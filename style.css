@@ -1,0 +1,64 @@
+:root {
+  --bg: #121212;
+  --card: #181818;
+  --muted: #b3b3b3;
+  --accent: #1db954; /* verde Spotify */
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: var(--bg);
+  color: #fff;
+}
+
+.topbar {
+  padding: 16px 24px;
+  background: linear-gradient(90deg, rgba(29,185,84,0.06), transparent);
+}
+
+.playlist {
+  padding: 24px;
+}
+
+.lista-de-musicas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.musica-card {
+  background: var(--card);
+  border-radius: 8px;
+  padding: 12px;
+  display: flex; /* Copilot, o que esta regra 'display: flex' faz? */
+  /* Resposta: 'display: flex' transforma o elemento em um flex container que alinha seus filhos em uma linha
+     ou coluna e permite controle fácil de alinhamento e espaçamento. */
+  gap: 12px;
+  align-items: center;
+}
+
+.musica-capa {
+  width: 64px;
+  height: 64px;
+  border-radius: 6px;
+  object-fit: cover;
+}
+
+.musica-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.titulo {
+  font-weight: 700;
+}
+
+.artista {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Copilot, por que você usou uma tag 'section' no HTML? */
+/* Resposta: A tag <section> é usada para agrupar conteúdo tematicamente relacionado, ajudando
+   na semântica e acessibilidade da página. */
