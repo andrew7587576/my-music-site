@@ -1,0 +1,10 @@
+Repositório GitHub: https://github.com/andrew7587576/my-music-site
+Deploy Vercel: https://my-music-site-6v3o.vercel.app/
+
+Arquivos gerados no workspace:
+- index.html (estrutura básica + div #lista-de-musicas)
+- style.css (estilos e comentários explicativos)
+- app.js (array 'musicas' e função de renderização)
+- deploy-notes.md (resumo sobre Vercel)
+- deploy-link.txt (link público salvo)
+- understanding-prompt-response.md (explicação final solicitada)
